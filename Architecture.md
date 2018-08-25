@@ -1,5 +1,3 @@
-Architecture Diagram:
-
 Extension.ts registers the extension commands.
 
 PreviewManager.ts creates the arepl "preview" (sidebar), starts AREPL, and registers handlers for user input.
