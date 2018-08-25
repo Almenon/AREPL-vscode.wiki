@@ -10,3 +10,5 @@ turtle.setup(width=500, height=500, startx=-1, starty=0)
 turtle.forward(100)
 turtle.left(90)
 ```
+
+Note on p5: There are some outstanding bugs that will cause p5 animation library to fail.  See https://github.com/Almenon/AREPL-backend/issues/31 and https://github.com/Almenon/AREPL-backend/issues/32
