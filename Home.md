@@ -6,6 +6,8 @@ Welcome to the AREPL-vscode wiki!
 
 [Looking at variables in functions (or other local scopes)](https://github.com/Almenon/AREPL-vscode/wiki/Looking-at-variables-in-functions-(or-other-local-scopes))
 
+[Using AREPL for coding challenges like HackerRank](https://github.com/Almenon/AREPL-vscode/wiki/Using-AREPL-with-coding-challenges)
+
 ## For Contributes to the AREPL-vscode project:
 
 [Getting Started](https://github.com/Almenon/AREPL-vscode/wiki/Getting-Started-developing-AREPL)
