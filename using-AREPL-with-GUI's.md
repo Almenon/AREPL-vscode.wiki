@@ -1,4 +1,6 @@
-You can use arepl for working with gui's like turtle or many others.  Each time you edit the code the gui restarts, so to make it less annoying the typing debounce is automatically increased for a longer delay before execution. Or you can switch to execute on save/keybinding.  I also suggest coding it so the gui appears on the side (not blocking your view of your code), like so:
+You can use arepl for working with gui's like turtle or many others.  Each time you edit the code the gui restarts, so to make it less annoying the typing debounce is automatically increased for a longer delay before execution. Or you can switch to execute on save/keybinding.  
+
+I also suggest coding it so the gui appears on the side (not blocking your view of your code), like so:
 
 ```python
 import turtle
