@@ -6,4 +6,6 @@ Welcome to the AREPL-vscode wiki!
 
 ## For Contributes to the AREPL-vscode project:
 
+[Getting Started](https://github.com/Almenon/AREPL-vscode/wiki/Getting-Started-developing-AREPL)
+
 [Architecture](https://github.com/Almenon/AREPL-vscode/wiki/Architecture)
