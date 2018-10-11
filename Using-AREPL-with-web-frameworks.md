@@ -23,3 +23,28 @@ def hello(a):
 
 app.run()
 ```
+
+AREPL would show the following output at first:
+```
+Print Output:
+ * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+-{
+}
+```
+
+If you go to the url you will get a 404 not found. Don't worry! Your method requires a argument, so append a random word to the url. For example, http://127.0.0.1:5000/fallafel
+
+Once you do that AREPL should look like below:
+
+```
+Print Output:
+ * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+127.0.0.1 - - [11/Oct/2018 07:27:08] "GET / HTTP/1.1" 404 -
+127.0.0.1 - - [11/Oct/2018 07:18:59] "GET /fallafel HTTP/1.1" 200 -
+-{
+    hello vars line 9: -{
+        a: "fallafel",
+        html: "<b>Hello World!</b>"
+    }
+}
+```
