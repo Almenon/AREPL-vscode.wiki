@@ -8,6 +8,8 @@ Welcome to the AREPL-vscode wiki!
 
 [Using AREPL for coding challenges like HackerRank](https://github.com/Almenon/AREPL-vscode/wiki/Using-AREPL-with-coding-challenges)
 
+[Using AREPL with GUI's](https://github.com/Almenon/AREPL-vscode/wiki/Using-AREPL-with-GUI's)
+
 ## For Contributes to the AREPL-vscode project:
 
 [Getting Started](https://github.com/Almenon/AREPL-vscode/wiki/Getting-Started-developing-AREPL)
