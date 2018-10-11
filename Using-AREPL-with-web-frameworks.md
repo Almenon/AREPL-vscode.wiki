@@ -48,3 +48,5 @@ Print Output:
     }
 }
 ```
+
+It's a open field from here on out - have fun! If you want you can follow the [official flask tutorial](http://flask.pocoo.org/docs/1.0/quickstart/#routing)
