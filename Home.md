@@ -10,6 +10,8 @@ Welcome to the AREPL-vscode wiki!
 
 [Using AREPL with GUI's](https://github.com/Almenon/AREPL-vscode/wiki/Using-AREPL-with-GUI's)
 
+[Using AREPL with web frameworks](https://github.com/Almenon/AREPL-vscode/wiki/Using-AREPL-with-web-frameworks)
+
 ## For Contributes to the AREPL-vscode project:
 
 [Getting Started](https://github.com/Almenon/AREPL-vscode/wiki/Getting-Started-developing-AREPL)
