@@ -1,6 +1,6 @@
 Extension.ts registers the extension commands.
 
-PreviewManager.ts creates the arepl "preview" (sidebar), starts AREPL, and registers handlers for user input.
+PreviewManager.ts creates the arepl "preview" (webview sidebar), starts AREPL, and registers handlers for user input.
 
 User input goes through toAreplLogic to the arepl backend node module and gets evaluated by the python process there.
 
