@@ -11,4 +11,19 @@ turtle.forward(100)
 turtle.left(90)
 ```
 
+Or with [PySimpleGui](https://pysimplegui.readthedocs.io/) you can use the location paramater:
+```python
+import PySimpleGUI as sg
+
+# 0,0 is top left
+startx = 1000 # A higher value will make the window appear more on the right side of the screen
+starty = 0
+
+# window layout - see PySimpleGui documentation for more info
+layout = [[sg.Text('Input:')], [sg.Input()], [sg.OK(), sg.Cancel()]]
+
+# spawn the window
+event, (input,) = sg.Window('Title', location=(startx,starty)).Layout(layout).Read()
+```
+
 Note on p5: There are some outstanding bugs that will cause p5 animation library to fail.  See https://github.com/Almenon/AREPL-backend/issues/31 and https://github.com/Almenon/AREPL-backend/issues/32
