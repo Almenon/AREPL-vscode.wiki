@@ -13,7 +13,7 @@ turtle.left(90)
 
 Note that the GUI will steal focus from vscode, so if you do not already know it I highly suggest memorizing the shortcut to switch focus back to the previous application. (alt-tab on windows, command-tab on mac)
 
-Or with [PySimpleGui](https://pysimplegui.readthedocs.io/) you can use the location paramater:
+With [PySimpleGui](https://pysimplegui.readthedocs.io/) you can use the location paramater to control where the window appears:
 ```python
 import PySimpleGUI as sg
 
