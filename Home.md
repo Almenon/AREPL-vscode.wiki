@@ -1,4 +1,4 @@
-Welcome to the AREPL-vscode wiki! If you want to add or edit the wiki [raise an issue](https://github.com/Almenon/AREPL-vscode/issues/new) and I'll take a look.
+Welcome to the AREPL-vscode wiki! If you want to add or edit the wiki please [raise an issue](https://github.com/Almenon/AREPL-vscode/issues/new).
 
 ## Guides:
 
