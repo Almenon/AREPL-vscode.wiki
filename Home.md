@@ -4,7 +4,7 @@ Welcome to the AREPL-vscode wiki! If you want to add or edit the wiki please [ra
 
 [Looking at variables in functions (or other local scopes)](https://github.com/Almenon/AREPL-vscode/wiki/Looking-at-variables-in-functions-(or-other-local-scopes))
 
-[Using AREPL with stdin](https://github.com/Almenon/AREPL-vscode/wiki/Using-AREPL-with-stdin)
+[Using AREPL with input](https://github.com/Almenon/AREPL-vscode/wiki/Using-AREPL-with-input)
 
 [Using AREPL for coding challenges like HackerRank](https://github.com/Almenon/AREPL-vscode/wiki/Using-AREPL-with-coding-challenges)
 
