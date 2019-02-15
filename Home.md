@@ -6,8 +6,6 @@ Welcome to the AREPL-vscode wiki! If you want to add or edit the wiki please [ra
 
 [Using AREPL with input](https://github.com/Almenon/AREPL-vscode/wiki/Using-AREPL-with-input)
 
-[Using AREPL for coding challenges like HackerRank](https://github.com/Almenon/AREPL-vscode/wiki/Using-AREPL-with-coding-challenges)
-
 [Using AREPL with GUI's](https://github.com/Almenon/AREPL-vscode/wiki/Using-AREPL-with-GUI's)
 
 [Using AREPL with web frameworks](https://github.com/Almenon/AREPL-vscode/wiki/Using-AREPL-with-web-frameworks)
