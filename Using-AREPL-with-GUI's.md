@@ -1,4 +1,4 @@
-You can use Arepl for with gui's like turtle or many others.  Each time you edit the code the gui restarts, so to make it less annoying the AREPL automatically uses a longer delay after typing before restarting. THe extra delay can be controlled in the settings. Or you can switch to execute on save/keybinding.  
+You can use Arepl for with gui's like turtle or many others.  Each time you edit the code the gui restarts, so to make it less annoying the AREPL automatically uses a longer delay after typing before restarting. The extra delay can be controlled in the settings. Or you can switch to execute on save/keybinding.  
 
 I also suggest coding it so the gui appears on the side (not blocking your view of your code), like so:
 
