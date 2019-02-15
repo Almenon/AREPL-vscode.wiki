@@ -1,3 +1,0 @@
-AREPL currently [does not accept user input](https://github.com/Almenon/AREPL-vscode/issues/6).  Many coding challenges like leetcode rely on user input, so if you directly copy and paste the question into AREPL it will be stuck waiting on user input and become unresponsive.
-
-To fix this you will need to hardcode the user input. You can find directions on hardcoding stdin [here](https://github.com/Almenon/AREPL-vscode/wiki/Using-AREPL-with-stdin).
