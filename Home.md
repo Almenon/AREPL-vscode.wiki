@@ -12,6 +12,8 @@ Welcome to the AREPL-vscode wiki! If you want to add or edit the wiki please [ra
 
 [Using AREPL with web frameworks](https://github.com/Almenon/AREPL-vscode/wiki/Using-AREPL-with-web-frameworks)
 
+[Customizing AREPL output](https://github.com/Almenon/AREPL-vscode/wiki/Customizing-arepl-output)
+
 ## For Contributors to the AREPL-vscode project:
 
 [Getting Started](https://github.com/Almenon/AREPL-vscode/wiki/Getting-Started-for-contributors-to-AREPL)
