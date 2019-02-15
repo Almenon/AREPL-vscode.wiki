@@ -18,7 +18,7 @@ app = Flask(__name__)
 @app.route("/<a>")
 def hello(a):
     html = "<b>Hello World!</b>"
-    dump() # use this to inspect the state of your variables
+    dump() # use this to inspect the state of your local variables
     return html
 
 app.run()
