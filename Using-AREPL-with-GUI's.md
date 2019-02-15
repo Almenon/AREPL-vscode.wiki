@@ -37,4 +37,4 @@ f.canvas.manager.window.wm_geometry("+1200+0") #right-hand side
 
 **[p5](https://github.com/p5py/p5)**:
 
-There are some outstanding bugs that will cause p5 animation library to fail.  See https://github.com/Almenon/AREPL-backend/issues/31 and https://github.com/Almenon/AREPL-backend/issues/32
+There are some outstanding bugs that will cause p5 animation library to fail.  See https://github.com/Almenon/AREPL-backend/issues/31
