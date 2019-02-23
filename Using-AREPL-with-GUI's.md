@@ -1,6 +1,6 @@
 You can use Arepl with gui's like turtle and many others.  Each time you edit the code the gui restarts, so to make it less annoying AREPL automatically uses a longer delay after typing before restarting. The extra delay can be controlled in the settings. Or you can switch to execute on save/keybinding.  
 
-I also suggest coding it so the gui appears on the side (not blocking your view of your code), like so:
+I suggest coding it so the gui appears on the side (not blocking your view of your code), like so:
 
 ```python
 import turtle
