@@ -39,6 +39,6 @@ f.canvas.manager.window.wm_geometry("+1200+0") #right-hand side
 
 There are some outstanding bugs that will cause p5 animation library to fail.  See https://github.com/Almenon/AREPL-backend/issues/31
 
-**Pyglet**
+**[Pyglet](https://bitbucket.org/pyglet/pyglet/wiki/Home)**
 
 https://pyglet.readthedocs.io/en/pyglet-1.3-maintenance/programming_guide/windowing.html#size-and-position
