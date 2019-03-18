@@ -12,7 +12,7 @@ Welcome to the AREPL-vscode wiki! If you want to add or edit the wiki please [ra
 
 [Customizing AREPL output](https://github.com/Almenon/AREPL-vscode/wiki/Customizing-arepl-output)
 
-[Caching data inbetween runs](Caching data between runs)
+[Caching data inbetween runs](https://github.com/Almenon/AREPL-vscode/wiki/Caching-data-between-runs)
 
 ## For Contributors to the AREPL-vscode project:
 
