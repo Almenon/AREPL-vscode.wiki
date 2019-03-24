@@ -1,6 +1,6 @@
 Sometimes you might execute a lengthy query that you do not want to run again. Never fear, you can cache the result so it is saved inbetween runs!  You have two options:
 
-1. use #$save (see readme)
+1. use #$save (see [readme](https://github.com/Almenon/AREPL-vscode/blob/master/README.md))
 
 2. Using "areplStore"
 
