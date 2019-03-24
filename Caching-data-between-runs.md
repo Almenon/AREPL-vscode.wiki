@@ -29,6 +29,6 @@ from time import sleep
 def longLastingFunction():
   sleep(5)
 
-# areplStore = longLastingFunction() # comment this out now that store already has data
+# areplStore = longLastingFunction() # comment this out - we don't want to call longLastingFunction twice!
 print(areplStore) # now I can get the function result without actually running the function!
 ```
