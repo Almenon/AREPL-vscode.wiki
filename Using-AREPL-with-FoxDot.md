@@ -28,6 +28,7 @@ p1 >> pluck([0,2,4])
 help(P[0].amen)
 
 # see https://github.com/Qirky/FoxDot for more documentation
+# and https://github.com/Qirky/FoxDot-Worksheet
 ```
 
 
