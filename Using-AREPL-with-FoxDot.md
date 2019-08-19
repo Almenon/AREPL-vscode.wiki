@@ -1,8 +1,4 @@
-set AREPL.showGlobalVars to False - this offers a big speed improvement when importing FoxDot
-
-_currently if it's set to True and you import FoxDot Arepl will silently crash_ 😬 
-
-_This will be fixed next release!_
+set AREPL.showGlobalVars to False - this offers a _big_ speed improvement when importing FoxDot
 
 ---
 
