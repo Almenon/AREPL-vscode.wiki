@@ -4,7 +4,7 @@ Sometimes you might execute a lengthy query that you do not want to run again. N
 
 2. Using "arepl_store"
 
-areplStore is a variable that will hold data between runs.
+arepl_store is a variable that will hold data between runs.
 
 If you assign a value to it and then comment that line out you can still reference that variable.
 
