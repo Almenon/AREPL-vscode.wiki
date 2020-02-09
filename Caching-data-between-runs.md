@@ -2,7 +2,7 @@ Sometimes you might execute a lengthy query that you do not want to run again. N
 
 1. use #$save (see [readme](https://github.com/Almenon/AREPL-vscode/blob/master/README.md))
 
-2. Using "areplStore"
+2. Using "arepl_store"
 
 areplStore is a variable that will hold data between runs.
 
@@ -21,7 +21,7 @@ from time import sleep
 def longLastingFunction():
   sleep(5)
 
-areplStore = longLastingFunction() # Instead I'll put it in my store
+arepl_store = longLastingFunction() # Instead I'll put it in my store
 ```
 
 ```python
@@ -29,6 +29,6 @@ from time import sleep
 def longLastingFunction():
   sleep(5)
 
-# areplStore = longLastingFunction() # comment this out - we don't want to call longLastingFunction twice!
-print(areplStore) # now I can get the function result without actually running the function!
+# arepl_store = longLastingFunction() # comment this out - we don't want to call longLastingFunction twice!
+print(arepl_store) # now I can get the function result without actually running the function!
 ```
