@@ -10,24 +10,33 @@ If you assign a value to it and then comment that line out you can still referen
 
 ```python
 from time import sleep
+from random import random
+
 def longLastingFunction():
   sleep(5)
+  return random()
 
 x = longLastingFunction() # ugg takes forever each run
 ```
 
 ```python
 from time import sleep
+from random import random
+
 def longLastingFunction():
   sleep(5)
+  return random()
 
 arepl_store = longLastingFunction() # Instead I'll put it in my store
 ```
 
 ```python
 from time import sleep
+from random import random
+
 def longLastingFunction():
   sleep(5)
+  return random()
 
 # arepl_store = longLastingFunction() # comment this out - we don't want to call longLastingFunction twice!
 print(arepl_store) # now I can get the function result without actually running the function!
