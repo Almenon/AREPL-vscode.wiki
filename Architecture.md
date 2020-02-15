@@ -8,6 +8,8 @@ Return output goes through previewContainer and html is rendered in pythonPrevie
 
 ![](https://github.com/Almenon/AREPL-vscode/blob/master/dependencygraph.svg)
 
+^ Diagram is slightly out of date. Unfortunately I get an error when trying to re-generate it.
+
 <!-- to generate graph you need dep-cruiser and dot 
 see package.json
 https://github.com/sverweij/dependency-cruiser
