@@ -8,6 +8,12 @@ Return output goes through previewContainer and html is rendered in pythonPrevie
 
 ![](https://github.com/Almenon/AREPL-vscode/blob/master/dependencygraph.svg)
 
+<!-- to generate graph you need dep-cruiser and dot 
+see package.json
+https://github.com/sverweij/dependency-cruiser
+https://graphviz.gitlab.io/_pages/Download/Download_windows.html
+-->
+
 You can find the arepl-backend package [here](https://github.com/Almenon/AREPL-backend).
 
 ### Tests:
