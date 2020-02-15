@@ -7,3 +7,32 @@ User input goes through toAreplLogic to the arepl backend node module and gets e
 Return output goes through previewContainer and html is rendered in pythonPreview.ts
 
 ![](https://github.com/Almenon/AREPL-vscode/blob/master/dependencygraph.svg)
+
+### Tests:
+
+The .spec tests are unit tests that can be ran with mocha. 
+I suggest using mocha extension with vscode. I use the following settings:
+```json
+"mochaExplorer.files": "test/*.ts",
+"mochaExplorer.require": "ts-node/register",
+"mochaExplorer.ui": "tdd"
+```
+
+The files in /suite are integration tests. They run with a instance of vscode. I use the following launch config:
+
+```
+		{
+			"name": "Integration Tests",
+			"type": "extensionHost",
+			"request": "launch",
+			"runtimeExecutable": "${execPath}",
+			"args": [
+				"--disable-extensions",
+				"--extensionDevelopmentPath=${workspaceFolder}",
+				"--extensionTestsPath=${workspaceFolder}/out/test/suite/index"
+			],
+			"stopOnEntry": false,
+			"outFiles": ["${workspaceFolder}/out/test/**/*.js"],
+			"preLaunchTask": "npm"
+		}
+```
