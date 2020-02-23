@@ -1,4 +1,4 @@
-You can use Arepl with gui's like turtle and many others.  Each time you edit the code the gui restarts, so to make it less annoying AREPL automatically uses a longer delay after typing before restarting. The extra delay can be controlled in the settings. Or you can switch to execute on save/keybinding.  
+You can use AREPL with graphical user interfaces (GUI's) like turtle and many others. Note that for certain libraries arepl automatically restarts so the visualization starts from fresh each time. To make this less annoying arepl automatically uses a longer delay after typing before restarting. The extra delay can be controlled in the settings. Or you can switch to execute on save/keybinding.
 
 I suggest coding it so the gui appears on the side (not blocking your view of your code), like so:
 
@@ -6,16 +6,18 @@ I suggest coding it so the gui appears on the side (not blocking your view of yo
 import turtle
 
 turtle.setup(width=500, height=500, startx=-1, starty=0)
+# turtle.reset()
+# uncomment above if you want turtle to reset each time
 
 turtle.forward(100)
 turtle.left(90)
 ```
 
-Note that the GUI will steal focus from vscode, so if you do not already know it I highly suggest memorizing the shortcut to switch focus back to the previous application. (alt-tab on windows, command-tab on mac)
+Note that the GUI might steal focus from vscode, so if you do not already know it I highly suggest memorizing the shortcut to switch focus back to the previous application. (alt-tab on windows, command-tab on mac)
 
   
 
-With [**PySimpleGui**](https://pysimplegui.readthedocs.io/) you can use the location paramater to control where the window appears:
+With [**PySimpleGui**](https://pysimplegui.readthedocs.io/) you can use the location parameter to control where the window appears:
 ```python
 import PySimpleGUI as sg
 
