@@ -43,6 +43,8 @@ mngr.canvas.manager.window.wm_geometry("+1200+0") #right-hand side
 plt.show()
 ```
 
+*depends on the backend used - if this doesn't work see [this stackoverflow](https://stackoverflow.com/questions/7449585/how-do-you-set-the-absolute-position-of-figure-windows-with-matplotlib)*
+
 **[Pyglet](https://bitbucket.org/pyglet/pyglet/wiki/Home)**
 
 https://pyglet.readthedocs.io/en/pyglet-1.3-maintenance/programming_guide/windowing.html#size-and-position
