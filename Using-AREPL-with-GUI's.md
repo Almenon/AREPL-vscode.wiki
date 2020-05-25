@@ -34,7 +34,13 @@ event, (input,) = sg.Window('Title', location=(startx,starty)).Layout(layout).Re
 
 **[Matplotlib:](https://stackoverflow.com/questions/7449585/how-do-you-set-the-absolute-position-of-figure-windows-with-matplotlib)**
 ```python
-f.canvas.manager.window.wm_geometry("+1200+0") #right-hand side
+import matplotlib.pyplot as plt
+plt.plot([1, 2, 3, 50])
+plt.ylabel('some numbers')
+mngr = plt.get_current_fig_manager()
+mngr.canvas.manager.window.wm_geometry("+1200+0") #right-hand side
+
+plt.show()
 ```
 
 **[Pyglet](https://bitbucket.org/pyglet/pyglet/wiki/Home)**
