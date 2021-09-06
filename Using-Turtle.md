@@ -32,3 +32,5 @@ for i in range(50):
     square()
     turtle.left(5)
 ```
+
+![](https://i.imgur.com/rpRz06u.png)
