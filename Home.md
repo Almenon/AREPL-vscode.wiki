@@ -19,3 +19,5 @@ Welcome to the AREPL-vscode wiki! If you want to add or edit the wiki please [ra
 [Getting Started](https://github.com/Almenon/AREPL-vscode/wiki/Getting-Started-for-contributors-to-AREPL)
 
 [Architecture](https://github.com/Almenon/AREPL-vscode/wiki/Architecture)
+
+[Publishing the extension](https://github.com/Almenon/AREPL-vscode/wiki/Publishing-the-extension)
